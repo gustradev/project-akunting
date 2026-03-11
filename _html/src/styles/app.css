@@ -1,0 +1,22 @@
+:root {
+  --brand-primary: #f44336;
+  --brand-secondary: #4caf50;
+  --brand-bg-top: #fff8e1;
+  --brand-bg-bottom: #ffffff;
+}
+
+body {
+  margin: 0;
+  font-family: "Plus Jakarta Sans", "Segoe UI", sans-serif;
+  background: linear-gradient(180deg, var(--brand-bg-top) 0%, var(--brand-bg-bottom) 100%);
+}
+
+.app-header {
+  background: linear-gradient(90deg, #ffffff 0%, #ffebee 100%);
+  border-bottom: 1px solid #ef9a9a;
+}
+
+.app-navbar {
+  background: #ffffff;
+  border-right: 1px solid #ffccbc;
+}

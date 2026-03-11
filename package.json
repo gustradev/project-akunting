@@ -1,0 +1,23 @@
+{
+  "name": "project-akunting-opensource",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "branding:sync": "tsx scripts/sync-branding.ts",
+    "migration:coa": "tsx scripts/import-coa-to-erpnext.ts",
+    "migration:users": "tsx scripts/migration/users.ts",
+    "migration:customers": "tsx scripts/migration/customers.ts",
+    "migration:suppliers": "tsx scripts/migration/suppliers.ts",
+    "migration:items": "tsx scripts/migration/items.ts",
+    "migration:warehouse": "tsx scripts/migration/warehouse.ts",
+    "migration:opening-balances": "tsx scripts/migration/opening-balances.ts"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  },
+  "dependencies": {
+    "axios": "^1.7.9",
+    "form-data": "^4.0.1"
+  }
+}

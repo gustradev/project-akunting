@@ -1,0 +1,9 @@
+{
+  "name": "Aplikasi Akuntansi Desa",
+  "logo": "./assets/logo.png",
+  "favicon": "./assets/favicon.ico",
+  "primaryColor": "#FAFAFA",
+  "secondaryColor": "#4CAF50",
+  "erpLoginTitle": "Backoffice Akuntansi",
+  "erpDeskTitle": "ERP Backoffice"
+}
